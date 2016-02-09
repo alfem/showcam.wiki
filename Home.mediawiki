@@ -22,12 +22,12 @@ This tiny script mixes real-time video (from your webcam) with floating pictures
 
 == Usage ==
 
-* Create a script for your show (see [[showcam:Show Script|Show Script]] language)
+* Create a script for your show (see [[Show Script|Show Script]] language)
 * Run Showcam with this command:
 
   showcam -s -f my_presentation.show
 
 ("-s" to go fullscreen and "-f" to select your presentation script file)
 
-* Manage your presentation with [[showcam:keys]] and mouse.
+* Manage your presentation with [[keys]] and mouse.
 
