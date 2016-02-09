@@ -1,0 +1,33 @@
+== What is ShowCam? ==
+[[https://raw.githubusercontent.com/alfem/showcam/master/screenshots/showcam-capture01.jpg|right|350px]]
+
+Showcam is a program to make presentations with a "twist".
+
+This tiny script mixes real-time video (from your webcam) with floating pictures creating a virtual world where you interacts with your favourite objects. 
+
+== Features ==
+
+* Visualizes real-time video (background) and transparent PNGs (foreground)
+* Scriptable presentations with very simple language in a text file
+* Makes automatic comic balloons with text
+* Shows a big cursor arrow when needed
+
+== Installation ==
+
+* Install Python (probably it is already installed in your Linux box)
+* Install python-opencv and python-pygame packages
+* Download Showcam
+* Copy the showcam program to your desired location and make it executable
+
+
+== Usage ==
+
+* Create a script for your show (see [[showcam:Show Script|Show Script]] language)
+* Run Showcam with this command:
+
+  showcam -s -f my_presentation.show
+
+("-s" to go fullscreen and "-f" to select your presentation script file)
+
+* Manage your presentation with [[showcam:keys]] and mouse.
+
