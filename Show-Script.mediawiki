@@ -1,0 +1,41 @@
+== Show Script ==
+
+Showcam needs to read commands from a text file (the ''Show Script'').
+
+This human readable file contains:
+
+; Comments,
+: beggining with "#"
+
+;PAGE
+: to start a new page in your presentation
+
+;TEXT
+:to show a comic ballon
+:Parameters: text to show, horizontal position, vertical position, color
+
+;a ''file name''
+: to load and show a transparent PNG image over your webcam video.
+:Parameters: horizontal position, vertical position
+
+;PAUSE
+:to make showcam wait for a keypress
+
+== Parameters ==
+
+Horizontal and vertical positions must be expressed in percentage. 0% means the left upper corner and 100% the right lower one.
+
+Colors must be in the common hex format (#RRGGBB) used in HTML pages,
+
+== Sample script ==
+
+
+ # This is a comment
+ page
+ text,can I get your attention?,100,0,#aa0000
+ pause
+ page
+ guadalinexv7.png,50,0
+ pause
+ galleta_guadalinex_v7.png,100,50
+ pause
