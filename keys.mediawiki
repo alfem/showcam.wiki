@@ -1,5 +1,5 @@
 == Keys ==
-[[Imagen:Cursor.png|right]]
+[[https://raw.githubusercontent.com/alfem/showcam/master/pics/cursor.png|right]]
 '''ESC''' = Quit
 
 '''Right Arrow''' (or Page Down or Enter) = Next page
